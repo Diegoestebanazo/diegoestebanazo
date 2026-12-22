@@ -1,105 +1,77 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,30&height=180&section=header&text=Diego%20Azanza&fontSize=80&fontColor=ffffff&animation=fadeIn&desc=Ingeniero%20de%20Sistemas%20%7C%20Full%20Stack%20Dev%20%26%20Automatizaci%C3%B3n&descAlignY=65&descAlign=50" width="100%"/>
-</div>
 
-<div align="center">
-  <a href="https://github.com/Diegoestebanazo">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=2899F7&center=true&vCenter=true&width=850&lines=Full+Stack+Dev+%28%2B6+a%C3%B1os%29%3A+React%2C+Angular%2C+TypeScript;Backend+s%C3%B3lido+con+PHP%2C+Laravel+y+Node.js;Automatizaciones+con+n8n%2C+Kommo+CRM+y+Twilio;WordPress%2C+Landing+Pages%2C+PWAs+y+Despliegue+en+VPS" alt="Typing SVG" />
-  </a>
-</div>
+# Diego Azanza
+
+**Ingeniero de Sistemas · Desarrollador Full Stack (+6 años) · Automatización & Web**
+
+Cuenca, Ecuador &nbsp;·&nbsp; Disponible para **roles remotos** y **proyectos freelance**
 
 <br>
 
-### 👨‍💻 Sobre mí
+<a href="https://www.linkedin.com/in/diego-azanza/">
+  <img src="https://img.shields.io/badge/LinkedIn-Diego_Azanza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:teban_azanza97@hotmail.com">
+  <img src="https://img.shields.io/badge/Email-Contacto_Directo-1F2937?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
+</a>
 
-Ingeniero de Sistemas graduado en la Universidad Técnica de Machala con **más de 6 años de experiencia** diseñando y desarrollando aplicaciones web Full Stack, plataformas SaaS, sistemas logísticos multi-empresa, LMS, e-commerce y flujos de automatización comercial.
-
-- 🏗️ **Arquitectura Full Stack**: Desarrollo end-to-end de aplicaciones escalables (PWAs, APIs REST, paneles administrativos y multi-branding dinámico).
-- ⚡ **Automatización & CRM**: Creación de flujos automatizados con **n8n**, integraciones completas con **Kommo CRM** y mensajería con **Twilio / WhatsApp**.
-- 🌐 **Webs & Infraestructura**: Desarrollo de sitios y landing pages de conversión en **WordPress** y stacks modernos, con despliegue y administración en servidores VPS (**DigitalOcean / Linux**).
-- 📍 **Ubicación**: Cuenca, Ecuador — Disponible para **roles remotos** y **proyectos freelance**.
+</div>
 
 ---
 
-### 🚀 Stack Tecnológico
+### Perfil Profesional
 
-<div align="center">
+Soy **Ingeniero de Sistemas** graduado en la Universidad Técnica de Machala con **más de 6 años de experiencia** construyendo, manteniendo y desplegando software web en producción.
 
-<img src="https://img.shields.io/badge/Frontend-black?style=flat-square&logo=googlechrome&logoColor=white" />
-<br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Backend_%26_Automatizaci%C3%B3n-black?style=flat-square&logo=server&logoColor=white" />
-<br>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Kommo_CRM-1A73E8?style=for-the-badge&logo=probot&logoColor=white" />
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Bases_de_Datos_%26_Infraestructura-black?style=flat-square&logo=databricks&logoColor=white" />
-<br>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
-<br>
+Mi enfoque es práctico y directo: transformar necesidades reales de negocio en aplicaciones estables, automatizaciones que ahorran horas de trabajo manual y sitios web listos para producir resultados. Me apoyo en buenas prácticas de ingeniería y herramientas modernas (incluyendo flujos asistidos por IA) para entregar con velocidad sin descuidar calidad ni mantenibilidad.
 
 ---
 
-### 📊 Actividad y Estadísticas
+### Áreas de Especialidad
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diegoestebanazo&bg_color=00000000&color=2899F7&line=2899F7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diegoestebanazo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegoestebanazo&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" height="160" alt="languages graph" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Diegoestebanazo&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
-</div>
-
-<br>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>💻 Desarrollo Full Stack</h4>
+      Aplicaciones web completas, paneles administrativos, APIs REST, PWAs y arquitecturas multi-empresa con branding dinámico en <b>React, Angular, TypeScript, PHP/Laravel y Node.js</b>.
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚡ Automatización &amp; CRM</h4>
+      Diseño de flujos automatizados con <b>n8n</b>, integraciones completas con <b>Kommo CRM</b> y mensajería con <b>Twilio / WhatsApp</b> para ventas, seguimiento de leads y operación diaria.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌐 Webs &amp; Despliegue</h4>
+      Sitios corporativos y landing pages de conversión en <b>WordPress</b>, gestión de dominios y configuración <b>DNS (cdmon)</b>, y despliegue de proyectos en <b>DigitalOcean y Railway</b>.
+    </td>
+  </tr>
+</table>
 
 ---
 
-<div align="center">
-  <h3>📫 Conectemos</h3>
-  <p>¿Buscas un desarrollador Full Stack o automatizar procesos en tu empresa?</p>
-  <a href="https://www.linkedin.com/in/diego-azanza/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:teban_azanza97@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
-  </a>
-</div>
+### Experiencia en Producción
 
-<br>
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,30&height=30&section=footer" width="100%"/>
-</div>
+| Periodo | Rol y Empresa | Impacto y Soluciones Construidas |
+| :--- | :--- | :--- |
+| **2024 – Actualidad** | **Desarrollador Full Stack**<br>CARGOTRACK | Plataformas web multi-empresa para logística internacional y couriers (*USADirecto, EuroDirecto, Courec*), PWAs con branding dinámico, flujos en **n8n + Kommo CRM + Twilio**, landing pages en **WordPress** (*eurodirecto.com/envios-express*) y despliegue en **DigitalOcean / Railway / cdmon**. |
+| **2024** | **Desarrollador Full Stack**<br>COBANA *(Remoto)* | Aplicación y plataforma web para creación, control y generación de auditorías y reportes operativos del sector frutícola. |
+| **2023** | **Desarrollador Frontend**<br>IVI Educa *(Remoto)* | Desarrollo de interfaces responsivas en **Angular**, integración de APIs REST y flujos asíncronos. |
+| **2023** | **Desarrollador Frontend**<br>Camagare *(Remoto)* | Desarrollo Frontend con **Angular 12 y Bootstrap 5** para plataforma web de emisión y gestión de firmas electrónicas. |
+| **2020 – 2023** | **Desarrollador Frontend**<br>De una aprende | Plataforma **LMS**, tienda **E-commerce** y panel administrativo para venta de cursos online con certificados (**Angular, PrimeNG, APIs REST**). |
+
+---
+
+### Stack Tecnológico
+
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Backend & APIs** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Automatización, CRM & CMS** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Kommo CRM](https://img.shields.io/badge/Kommo_CRM-1A73E8?style=flat-square&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) |
+| **Bases de Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Infraestructura & Despliegue** | ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![DNS / cdmon](https://img.shields.io/badge/cdmon_%26_DNS-2563EB?style=flat-square&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+---
+
+> **¿Buscas un desarrollador Full Stack para tu equipo o necesitas automatizar procesos / lanzar un proyecto web?**
+> Escríbeme por [LinkedIn](https://www.linkedin.com/in/diego-azanza/) o a **teban_azanza97@hotmail.com** — respondo rápido.
